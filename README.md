@@ -31,7 +31,7 @@ This project is an Inventory Management System designed to manage IT assets. It 
 1. **Clone the Repository**
 
     ```sh
-    git clone 
+    git clone https://github.com/GoldenRetriever01/InventorySystem.git
     cd InventorySystem
     ```
 
